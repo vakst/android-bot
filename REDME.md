@@ -1,4 +1,7 @@
-## Installation
+# Description
+Mobile game bot
+
+# Installation
 
 1. **Install Python dependencies:**
 
